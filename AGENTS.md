@@ -1,0 +1,2 @@
+# Codex workflow
+Run `python -m unittest -v` and `python lab.py --eval` before editing adapters or retrieval. Add regression cases when handling a new failure. Keep the sample documents fictional. Test provider request/response handling with mocks; do not run live calls without explicit permission and credentials in the environment. Never ask for or commit key values. Clearly label demo scores and report live results separately.

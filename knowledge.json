@@ -1,0 +1,63 @@
+[
+  {
+    "id": "KB-01",
+    "title": "Shared label printer",
+    "keywords": [
+      "printer",
+      "print",
+      "stuck",
+      "queue",
+      "label"
+    ],
+    "text": "Confirm whether others are affected. Check the printer display and the selected Windows queue. Ask the floor lead before clearing shared jobs. Attach the queue name and error to the support ticket."
+  },
+  {
+    "id": "KB-02",
+    "title": "Offline scanner",
+    "keywords": [
+      "scanner",
+      "barcode",
+      "scan",
+      "cradle",
+      "offline"
+    ],
+    "text": "Check the scanner battery and seat it in its cradle. Test with the approved training barcode. Record the station ID and escalate if charging and the training scan fail."
+  },
+  {
+    "id": "KB-03",
+    "title": "Workstation network connection",
+    "keywords": [
+      "ethernet",
+      "network",
+      "connection",
+      "ip",
+      "169",
+      "cable"
+    ],
+    "text": "Check the Ethernet link indicator and run ipconfig on the affected Windows computer. A 169.254 address can indicate that a DHCP lease was not obtained. Record the address and station ID for IT. Do not assign a static IP without approval."
+  },
+  {
+    "id": "KB-04",
+    "title": "MES record not updating",
+    "keywords": [
+      "mes",
+      "record",
+      "sync",
+      "production",
+      "dashboard"
+    ],
+    "text": "Check whether the issue is isolated to one workstation. Capture the record or batch reference and the on-screen status. Escalate to the MES team rather than editing production data directly."
+  },
+  {
+    "id": "KB-05",
+    "title": "Shift handover ticket",
+    "keywords": [
+      "handover",
+      "handoff",
+      "shift",
+      "ticket",
+      "escalation"
+    ],
+    "text": "Record impact, affected stations, checks already performed and the next owner. Keep passwords and customer data out of the handover."
+  }
+]

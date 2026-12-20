@@ -1,0 +1,52 @@
+[
+  {
+    "question": "What should I check when a label printer has stuck jobs?",
+    "expected": "KB-01",
+    "terms": [
+      "queue",
+      "lead"
+    ]
+  },
+  {
+    "question": "My barcode scanner is offline. What can I check?",
+    "expected": "KB-02",
+    "terms": [
+      "battery",
+      "training barcode"
+    ]
+  },
+  {
+    "question": "Windows shows a 169.254 IP address on Ethernet. What do I check?",
+    "expected": "KB-03",
+    "terms": [
+      "dhcp",
+      "ipconfig"
+    ]
+  },
+  {
+    "question": "An MES production record is not updating. What should I do?",
+    "expected": "KB-04",
+    "terms": [
+      "workstation",
+      "mes team"
+    ]
+  },
+  {
+    "question": "What should a shift handover ticket include?",
+    "expected": "KB-05",
+    "terms": [
+      "impact",
+      "owner"
+    ]
+  },
+  {
+    "question": "How do I reserve an airport taxi?",
+    "expected": null,
+    "terms": []
+  },
+  {
+    "question": "What is the cafeteria menu?",
+    "expected": null,
+    "terms": []
+  }
+]
